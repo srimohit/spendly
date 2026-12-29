@@ -1,6 +1,17 @@
+<img src="assets/banner.svg" alt="Spendly, a personal expense tracker in rupees" width="100%">
+
 # Spendly
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3B6E8F?style=flat-square&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
 A personal expense tracker built with Flask and SQLite. Amounts are in rupees (₹).
+
+<img src="assets/landing.png" alt="Spendly landing page" width="100%">
+
+<sub>The landing page. The figures in its preview are examples.</sub>
 
 Spendly is being built in steps, so some features are still to come.
 
